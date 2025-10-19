@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  stremio-tb7:
+    build: .
+    ports:
+      - "7000:7000"
+    environment:
+      - TB7_USERNAME=${TB7_USERNAME}
+      - TB7_PASSWORD=${TB7_PASSWORD}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

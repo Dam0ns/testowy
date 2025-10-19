@@ -1,0 +1,6 @@
+/data/tokens.json
+/data/jars/
+/data/cookiejar.json
+node_modules/
+*.log
+/.env
